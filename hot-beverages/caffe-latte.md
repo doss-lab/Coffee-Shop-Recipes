@@ -8,6 +8,7 @@
 - 1 cup whole milk
 - Milk frother
 - Optional sweetener
+- Adding new entry for testing
 
 ## How to Make Caffè Latte
 
